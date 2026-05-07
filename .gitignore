@@ -1,0 +1,17 @@
+# PlatformIO build artifacts
+single_imu/.pio/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Session CSV logs
+single_imu/host_viewer/imu_session_*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
